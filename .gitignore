@@ -1,0 +1,6 @@
+data/
+models/
+*.pptx
+gru4rec.py
+.vscode/
+__pycache__/
